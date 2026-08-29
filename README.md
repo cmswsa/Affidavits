@@ -1,97 +1,46 @@
-# Affidavits — GitHub Pages Hosting
+# HP Gas Affidavit & Declaration Forms
 
-This repository hosts the **Affidavits** web application as a static website using **GitHub Pages**.
+This repository provides a **GitHub Pages entry URL** for the HP Gas Affidavit & Declaration Forms application.
 
-The application runs entirely in the browser and does not require a server, database, or backend.
+The actual application is currently hosted as a Google Apps Script web app:
 
-## Live Website
+`https://script.google.com/macros/s/AKfycbz6Ysy5Zyyj0hKJY4b-Q9gdrhJ9k7sagWqjyQMX_dy9DodKURpZKacJ-8e0sKAGfX9G1w/exec`
 
-After GitHub Pages is enabled, the site will be available at:
+GitHub Pages redirects visitors from your GitHub Pages URL to the Google Apps Script application.
 
-**https://cmswsa.github.io/Affidavits/**
+## Files
 
-## Repository Structure
+- `index.html` — GitHub Pages landing/redirect page
+- `README.md` — setup instructions
 
-```text
-Affidavits/
-├── index.html
-└── README.md
-```
+## Publish with GitHub Pages
 
-`index.html` contains the complete affidavit application.
+1. Create a new GitHub repository.
+2. Upload `index.html` and `README.md` to the repository root.
+3. Open **Settings** in the repository.
+4. Open **Pages**.
+5. Under **Build and deployment**, choose **Deploy from a branch**.
+6. Select:
+   - Branch: `main`
+   - Folder: `/ (root)`
+7. Click **Save**.
 
-## How to Host on GitHub Pages
+After GitHub publishes the site, the URL will normally be:
 
-1. Upload `index.html` and `README.md` to the root of the repository.
-2. Open the repository on GitHub.
-3. Go to **Settings**.
-4. Select **Pages**.
-5. Under **Build and deployment**, choose:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main`
-   - **Folder:** `/ (root)`
-6. Click **Save**.
+`https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
 
-GitHub will publish the website from the `main` branch.
-
-## Website URL
-
-For this repository:
-
-```text
-https://github.com/cmswsa/Affidavits
-```
-
-the GitHub Pages address is:
-
-```text
-https://cmswsa.github.io/Affidavits/
-```
-
-## Updating the Website
-
-To publish a newer version:
-
-1. Replace the existing `index.html` in the repository with the updated file.
-2. Commit the change to the `main` branch.
-3. GitHub Pages will redeploy the updated website automatically.
-
-No changes to the Pages settings are normally required.
-
-## Application Features
-
-The hosted page includes editable and printable forms such as:
-
-- Annexure A
-- Annexure B
-- Annexure C
-- Annexure D
-- Loss of Subscription Voucher — After Death
-- Loss of Subscription Voucher — Consumer Alive
-- No-Objection Certificate — Legal Heirs
-- Self-Declaration — No Ration Card
-
-The application also includes:
-
-- Browser-based form entry
-- A4 print layout
-- Current-date support
-- Place and Date fields
-- Aadhaar number validation where applicable
-- 17-digit LPG ID validation in the Legal Heirs NOC
-- Print support
-- Areas reserved for franking / e-stamp and physical attestation
-
-## Local Testing
-
-Before uploading to GitHub, you can test the website locally by opening:
-
-```text
-index.html
-```
-
-in Chrome, Edge, Firefox, or another modern browser.
+Opening that URL will redirect to the Google Apps Script application.
 
 ## Important
 
-This is a static document-preparation website. Users should verify all entered information and confirm the required supporting documents, stamp duty, notarization, attestation, or distributor requirements before submitting any affidavit or declaration.
+GitHub Pages is a static hosting service. It cannot directly execute Google Apps Script (`Code.gs`) on GitHub.
+
+This setup therefore uses GitHub Pages as the public-facing URL while the application itself continues running on Google Apps Script.
+
+## Optional custom domain
+
+You can also attach your own domain to the GitHub Pages repository from:
+
+**Repository → Settings → Pages → Custom domain**
+
+The custom domain will then redirect visitors to the Apps Script application through this `index.html`.
